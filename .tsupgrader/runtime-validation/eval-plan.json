@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-12-10T16:25:00+05:30",
+  "generatedOnPlatform": "win32",
+  "projectType": "webapp",
+  "setup": [],
+  "assertions": [
+    {
+      "name": "tsc-no-emit",
+      "kind": "process",
+      "command": "npx",
+      "args": ["tsc", "--noEmit"],
+      "verificationMethod": "exit-code",
+      "expected": "0",
+      "timeoutSeconds": 180
+    },
+    {
+      "name": "tests-pass",
+      "kind": "process",
+      "command": "npm",
+      "args": ["test"],
+      "verificationMethod": "test-results",
+      "expected": "0",
+      "timeoutSeconds": 180
+    },
+    {
+      "name": "development-homepage-200",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": ["run", "dev", "--", "-p", "3101"],
+      "url": "http://localhost:3101/",
+      "verificationMethod": "output-contains",
+      "expected": "Turning Ideas Into Intelligent Solutions.",
+      "timeoutSeconds": 120
+    }
+  ]
+}

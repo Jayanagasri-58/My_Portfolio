@@ -1,0 +1,136 @@
+{
+  "planHash": "2acd93d8fee5abfc8fdc84caecd99c2be8fed48115bec6fbe3a79dab82e4485d",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-10T11:56:39.0784266Z",
+  "retryCount": 3,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "tsc-no-emit",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "",
+        "durationMs": 12024
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E jaya-portfolio@1.0.0 test\r\n\u003E node --test\r\n\r\n\u2714 Framer Motion is installed and reduced-motion behavior is configured (9.7515ms)\r\n\u2714 hero reveals the name, types through roles, and moves its particle mesh (2.9147ms)\r\n\u2714 scroll, card, counter, and timeline effects are wired to their sections (2.7289ms)\r\n\u2714 actual project repositories remain configured (1.684ms)\r\n\u2139 tests 4\r\n\u2139 suites 0\r\n\u2139 pass 4\r\n\u2139 fail 0\r\n\u2139 cancelled 0\r\n\u2139 skipped 0\r\n\u2139 todo 0\r\n\u2139 duration_ms 243.6911\r\n",
+        "durationMs": 1713,
+        "testResults": {
+          "testFramework": "unknown",
+          "runnerDetectedFrom": "none",
+          "testsTotal": 0,
+          "testsPassed": 0,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": true
+        }
+      },
+      {
+        "name": "development-homepage-200",
+        "kind": "http-probe",
+        "verificationMethod": "output-contains",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022 class=\u0022dark scroll-smooth\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/css/app/layout.css?v=1796903798458\u0022 data-precedence=\u0022next_static/css/app/layout.css\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/webpack.js?v=1796903798458\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/main-app.js?v=1796903798458\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/app-pages-internals.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/app/page.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/polyfills.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody class=\u0022min-h-screen bg-[#06070B] font-sans text-slate-100 antialiased\u0022\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$?--\u003E\u003Ctemplate id=\u0022B:0\u0022\u003E\u003C/template\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cdiv class=\u0022relative min-h-screen bg-[#06070B] text-slate-100\u0022\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022site-ambient-background pointer-events-none fixed inset-0 z-0\u0022\u003E\u003C/div\u003E\u003Cdiv class=\u0022relative z-10\u0022\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022fixed inset-x-0 top-0 z-[70] h-[3px] origin-left bg-gradient-to-r from-cyan-300 via-indigo-400 to-fuchsia-400 shadow-[0_0_14px_rgba(34,211,238,0.65)]\u0022 style=\u0022transform:scaleX(0)\u0022\u003E\u003C/div\u003E\u003Cdiv aria-hidden=\u0022true\u0022 class=\u0022pointer-events-none fixed left-0 top-0 z-[80] hidden sm:block\u0022 style=\u0022opacity:0;transform:translateX(-40px) translateY(-40px)\u0022\u003E\u003Cspan class=\u0022absolute left-0 top-0 h-9 w-9 -translate-x-1/2 -translate-y-1/2 rounded-full border border-cyan-200/75 bg-cyan-200/[0.04] shadow-[0_0_22px_rgba(34,211,238,0.28)]\u0022 style=\u0022transform:none\u0022\u003E\u003C/span\u003E\u003Cspan class=\u0022absolute left-0 top-0 h-1.5 w-1.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-cyan-100 shadow-[0_0_10px_rgba(165,243,252,0.9)]\u0022\u003E\u003C/span\u003E\u003C/div\u003E\u003Cheader class=\u0022sticky top-0 z-50 transition-all duration-300 border-b border-transparent bg-transparent\u0022\u003E\u003Cnav aria-label=\u0022Primary Navigation\u0022 class=\u0022mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8\u0022\u003E\u003Ca href=\u0022#home\u0022 class=\u0022group inline-flex items-center gap-2.5 rounded-xl px-1 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400\u0022\u003E\u003Cspan class=\u0022flex h-9 w-9 items-center justify-center rounded-xl border border-cyan-400/30 bg-gradient-to-br from-cyan-500/20 via-indigo-500/20 to-purple-500/20 text-cyan-300 transition-transform duration-200 group-hover:scale-105\u0022\u003E\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u002224\u0022 height=\u002224\u0022 viewBox=\u00220 0 24 24\u0022 fill=\u0022none\u0022 stroke=\u0022currentColor\u0022 stroke-width=\u00222\u0022 stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022 class=\u0022lucide lucide-terminal h-4 w-4\u0022\u003E\u003Cpolyline points=\u00224 17 10 11 4 5\u0022\u003E\u003C/polyline\u003E\u003Cline x1=\u002212\u0022 x2=\u002220\u0022 y1=\u002219\u0022 y2=\u002219\u0022\u003E\u003C/line\u003E\u003C/svg\u003E\u003C/span\u003E\u003Cspan class=\u0022text-sm font-semibold tracking-tight text-white sm:text-base\u0022\u003EJaya.dev\u003C/span\u003E\u003C/a\u003E\u003Cul class=\u0022hidden items-center gap-1 md:flex\u0022\u003E\u003Cli\u003E\u003Ca href=\u0022#home\u0022 class=\u0022relative rounded-lg px-3.5 py-2 text-sm font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 text-white\u0022\u003E\u003Cspan class=\u0022absolute inset-0 -z-10 rounded-lg border border-white/10 bg-white/[0.07]\u0022\u003E\u003C/span\u003EHome\u003C/a\u003E\u003C/li\u003E\u003Cli\u003E\u003Ca href=\u0022#about\u0022 class=\u0022relative rounded-lg px-3.5 py-2 text-sm font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 text-slate-400 hover:bg-white/[0.04] hover:text-slate-100\u0022\u003EAbout\u003C/a\u003E\u003C/li\u003E\u003Cli\u003E\u003Ca href=\u0022#skills\u0022 class=\u0022relative rounded-lg px-3.5 py-2 text-sm font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 text-slate-400 hover:bg-white/[0.04] hover:text-slate-100\u0022\u003ESkills\u003C/a\u003E\u003C/li\u003E\u003Cli\u003E\u003Ca href=\u0022#projects\u0022 class=\u0022relative rounded-lg px-3.5 py-2 text-sm font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 text-slate-400 hover:bg-white/[0.04] hover:text-slate-100\u0022\u003EProjects\u003C/a\u003E\u003C/li\u003E\u003Cli\u003E\u003Ca href=\u0022#achievements\u0022 class=\u0022relative rounded-lg px-3.5 py-2 text-sm font-medium transition-colors duration-200 focus-visible:outline-no\n\u2026[truncated]",
+        "durationMs": 17750
+      }
+    ],
+    "executions": [
+      {
+        "source": "tsc-no-emit",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npx.CMD",
+        "args": [
+          "tsc",
+          "--noEmit"
+        ],
+        "cwd": "C:\\Users\\jayan\\OneDrive\\Desktop\\jayaa",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": null,
+        "nodeVersion": null,
+        "packageManager": null,
+        "packageManagerExecutable": null,
+        "packageManagerVersion": null,
+        "cleanup": {
+          "RootProcessId": 31264,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\Users\\jayan\\OneDrive\\Desktop\\jayaa",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.15.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.21.3",
+        "cleanup": {
+          "RootProcessId": 30764,
+          "Completed": true,
+          "ProcessesObserved": 8,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "development-homepage-200",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "-p",
+          "3101"
+        ],
+        "cwd": "C:\\Users\\jayan\\OneDrive\\Desktop\\jayaa",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.15.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.21.3",
+        "cleanup": {
+          "RootProcessId": 17684,
+          "Completed": true,
+          "ProcessesObserved": 12,
+          "ProcessesTerminated": 6,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}
