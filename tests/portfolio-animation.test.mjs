@@ -144,9 +144,9 @@ test("hero places social icons horizontally below CTA buttons and contact remove
   assert.ok(
     portfolio.includes("https://mail.google.com/mail/?view=cm&fs=1&to=jayanagasri2007@gmail.com")
   );
-  assert.ok(portfolio.includes('resumePath: "/resume/Jaya_Naga_Sri_Narina_Resume(1).pdf"'));
+  assert.ok(portfolio.includes('resumePath: "/resume/Jaya_Naga_Sri_Narina_Resume(2).pdf"'));
   const resumeBytes = await readFile(
-    new URL("../public/resume/Jaya_Naga_Sri_Narina_Resume(1).pdf", import.meta.url)
+    new URL("../public/resume/Jaya_Naga_Sri_Narina_Resume(2).pdf", import.meta.url)
   );
   assert.equal(resumeBytes.subarray(0, 5).toString("utf8"), "%PDF-");
   assert.ok(resumeBytes.length > 100_000);

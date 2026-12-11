@@ -68,8 +68,8 @@ export const portfolioConfig = {
     /**
      * Swap this path if you replace the generated PDF in /public/resume/
      */
-    resumePath: "/resume/Jaya_Naga_Sri_Narina_Resume(1).pdf",
-    resumeFileName: "Jaya_Naga_Sri_Narina_Resume(1).pdf",
+    resumePath: "/resume/Jaya_Naga_Sri_Narina_Resume(2).pdf",
+    resumeFileName: "Jaya_Naga_Sri_Narina_Resume(2).pdf",
   },
 
   seo: {
